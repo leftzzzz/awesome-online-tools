@@ -1500,6 +1500,14 @@
     "url": "https://www.toolsofweb.com/tools/file/subtitle-converter"
   },
   {
+    "category": "Developer Tools",
+    "description": "Free developer tools: code playgrounds for Python, PHP, Java, C++ and Go, JSON/XML converters, formatters, text diff, regex testing and Unix timestamp conversion.",
+    "featured": false,
+    "name": "iLoveDevTool",
+    "pricing": "Free",
+    "url": "https://www.ilovedevtool.com/en-US"
+  },
+  {
     "name": "Filenoodle",
     "url": "https://filenoodle.com/",
     "description": "Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads.",
