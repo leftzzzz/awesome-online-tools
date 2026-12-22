@@ -1591,7 +1591,7 @@
     "name": "iLoveDevTool",
     "url": "https://www.ilovedevtool.com/en-US",
     "category": "Developer Tools",
-    "pricing": "Freemium",
+    "pricing": "Free",
     "description": "Developer tools including code playgrounds for Python, PHP, Java, C++ and Go, JSON/XML converters, formatters, text diff and regex testing.",
     "featured": false
   },
